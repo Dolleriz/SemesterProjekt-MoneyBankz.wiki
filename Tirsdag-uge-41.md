@@ -10,7 +10,9 @@
 1. Rum hvor spilleren starter udenfor ved skraldespandene (start area).
 * UML bliver dannet.
 * Rapporten bliver dannet og deles ud mellem medlemmerne på Google Docs.
+* Trello board dannet og er klar.
 
 ### Skal laves/kigges på i løbet af efterårsferien:
+https://trello.com/invite/b/xMKYL7gZ/af50fb1aa57d15afcce5040058b5d14c/moneybankz
 * Forskellige rum skal tilføjes -  
 * Rapporten skal kigges på. - Alle
