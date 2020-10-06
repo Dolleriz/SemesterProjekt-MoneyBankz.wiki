@@ -14,5 +14,5 @@
 
 ### Skal laves/kigges på i løbet af efterårsferien:
 https://trello.com/invite/b/xMKYL7gZ/af50fb1aa57d15afcce5040058b5d14c/moneybankz
-* Forskellige rum skal tilføjes -  
-* Rapporten skal kigges på. - Alle
+* Forskellige rum skal tilføjes.
+* Rapporten skal kigges på.
