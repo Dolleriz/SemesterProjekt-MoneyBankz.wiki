@@ -5,3 +5,5 @@
  - tilføjet doc med noter fra game-based learning artikel til google drive
  - arbejdet på UML-diagrammer for vores kode
  - arbejdet videre med Trash klassen
+Thomas kigger på points system
+Sandra arbejder videre med Trashcan 
